@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "country": {
-    "BR": 1179,
+    "BR": 1181,
     "PT": 7,
     "AO": 5,
     "US": 5,
@@ -10,10 +10,10 @@
     "JP": 2,
     "PY": 2,
     "FR": 2,
-    "CD": 1,
     "DE": 1,
-    "IN": 1,
+    "CD": 1,
     "JO": 1,
+    "IN": 1,
     "BJ": 1,
     "LU": 1,
     "DO": 1,
@@ -27,8 +27,8 @@
     "IE": 1
   },
   "city": {
-    "São Paulo, São Paulo (state)": 124,
-    "Rio de Janeiro, Rio de Janeiro (state)": 67,
+    "São Paulo, São Paulo (state)": 125,
+    "Rio de Janeiro, Rio de Janeiro (state)": 68,
     "Campo Limpo Paulista, São Paulo (state)": 47,
     "Belo Horizonte, Minas Gerais": 20,
     "Salvador, Bahia": 19,
@@ -62,35 +62,35 @@
     "Franca, São Paulo (state)": 5,
     "São Bernardo do Campo, São Paulo (state)": 5,
     "São João de Meriti, Rio de Janeiro (state)": 5,
-    "Nova Iguaçu, Rio de Janeiro (state)": 5,
     "Grajaú, Maranhão": 5,
+    "Nova Iguaçu, Rio de Janeiro (state)": 5,
     "Cotia, São Paulo (state)": 5,
     "São José do Rio Prêto, São Paulo (state)": 5,
     "Santo André, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
+    "Uberlândia, Minas Gerais": 4,
     "Uberaba, Minas Gerais": 4,
-    "Luanda, Luanda Province": 4,
-    "Embu das Artes, São Paulo (state)": 4
+    "Joinville, Santa Catarina": 4
   },
   "age": {
-    "35-44": 353,
+    "35-44": 354,
     "25-34": 314,
     "45-54": 267,
-    "55-64": 121,
+    "55-64": 122,
     "18-24": 104,
     "65+": 42,
     "13-17": 22
   },
   "gender": {
-    "F": 619,
+    "F": 621,
     "M": 436,
     "U": 168
   },
   "state": {
-    "São Paulo": 287,
-    "Rio de Janeiro": 100,
-    "Minas Gerais": 24,
+    "São Paulo": 284,
+    "Rio de Janeiro": 101,
+    "Minas Gerais": 28,
     "Pernambuco": 23,
     "Bahia": 19,
     "Goiás": 17,
@@ -106,6 +106,6 @@
     "Alagoas": 6,
     "Mato Grosso": 6,
     "Pará": 5,
-    "Luanda Province": 4
+    "Santa Catarina": 4
   }
 }
