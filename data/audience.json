@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "country": {
-    "BR": 1183,
+    "BR": 1184,
     "PT": 7,
     "AO": 5,
     "US": 5,
@@ -10,10 +10,10 @@
     "JP": 2,
     "PY": 2,
     "FR": 2,
-    "CD": 1,
     "DE": 1,
-    "IN": 1,
+    "CD": 1,
     "JO": 1,
+    "IN": 1,
     "BJ": 1,
     "LU": 1,
     "DO": 1,
@@ -27,7 +27,7 @@
     "IE": 1
   },
   "city": {
-    "São Paulo, São Paulo (state)": 123,
+    "São Paulo, São Paulo (state)": 124,
     "Rio de Janeiro, Rio de Janeiro (state)": 68,
     "Campo Limpo Paulista, São Paulo (state)": 46,
     "Belo Horizonte, Minas Gerais": 20,
@@ -44,12 +44,12 @@
     "Campinas, São Paulo (state)": 10,
     "Porto Alegre, Rio Grande do Sul": 9,
     "Campo Grande, Mato Grosso do Sul": 9,
-    "Natal, Rio Grande do Norte": 9,
     "Taguatinga, Federal District": 9,
     "São Luís, Maranhão": 8,
     "São José dos Campos, São Paulo (state)": 8,
     "Osasco, São Paulo (state)": 8,
     "Niterói, Rio de Janeiro (state)": 7,
+    "Natal, Rio Grande do Norte": 7,
     "Camaragibe, Pernambuco": 7,
     "Maceió, Alagoas": 6,
     "Sorocaba, São Paulo (state)": 6,
@@ -59,7 +59,6 @@
     "São Vicente, São Paulo (state)": 5,
     "Vila Velha, Espírito Santo": 5,
     "Cariacica, Espírito Santo": 5,
-    "Franca, São Paulo (state)": 5,
     "São Bernardo do Campo, São Paulo (state)": 5,
     "Santos, São Paulo (state)": 5,
     "São João de Meriti, Rio de Janeiro (state)": 5,
@@ -70,12 +69,13 @@
     "Santo André, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
-    "Ribeirão Prêto, São Paulo (state)": 4,
-    "Pindamonhangaba, São Paulo (state)": 4
+    "Embu das Artes, São Paulo (state)": 4,
+    "Joinville, Santa Catarina": 4,
+    "Franco da Rocha, São Paulo (state)": 4
   },
   "age": {
     "35-44": 353,
-    "25-34": 315,
+    "25-34": 316,
     "45-54": 268,
     "55-64": 122,
     "18-24": 104,
@@ -84,11 +84,11 @@
   },
   "gender": {
     "F": 622,
-    "M": 437,
+    "M": 438,
     "U": 168
   },
   "state": {
-    "São Paulo": 291,
+    "São Paulo": 287,
     "Rio de Janeiro": 101,
     "Pernambuco": 24,
     "Minas Gerais": 20,
@@ -101,10 +101,11 @@
     "Espírito Santo": 10,
     "Rio Grande do Sul": 9,
     "Mato Grosso do Sul": 9,
-    "Rio Grande do Norte": 9,
     "Federal District": 9,
+    "Rio Grande do Norte": 7,
     "Alagoas": 6,
     "Mato Grosso": 6,
-    "Pará": 5
+    "Pará": 5,
+    "Santa Catarina": 4
   }
 }
