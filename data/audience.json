@@ -10,8 +10,8 @@
     "JP": 2,
     "PY": 2,
     "FR": 2,
-    "DE": 1,
     "CD": 1,
+    "DE": 1,
     "JO": 1,
     "IN": 1,
     "BJ": 1,
@@ -27,16 +27,16 @@
     "IE": 1
   },
   "city": {
-    "São Paulo, São Paulo (state)": 124,
+    "São Paulo, São Paulo (state)": 122,
     "Rio de Janeiro, Rio de Janeiro (state)": 68,
     "Campo Limpo Paulista, São Paulo (state)": 46,
     "Belo Horizonte, Minas Gerais": 20,
     "Salvador, Bahia": 19,
-    "Jundiaí, São Paulo (state)": 17,
+    "Jundiaí, São Paulo (state)": 18,
     "Goiânia, Goiás": 17,
     "Curitiba, Paraná": 16,
+    "Várzea Paulista, São Paulo (state)": 14,
     "Fortaleza, Ceará": 14,
-    "Várzea Paulista, São Paulo (state)": 13,
     "Manaus, Amazonas": 12,
     "Recife, Pernambuco": 11,
     "Guarulhos, São Paulo (state)": 11,
@@ -48,8 +48,8 @@
     "São Luís, Maranhão": 8,
     "São José dos Campos, São Paulo (state)": 8,
     "Osasco, São Paulo (state)": 8,
+    "Natal, Rio Grande do Norte": 8,
     "Niterói, Rio de Janeiro (state)": 7,
-    "Natal, Rio Grande do Norte": 7,
     "Camaragibe, Pernambuco": 7,
     "Maceió, Alagoas": 6,
     "Sorocaba, São Paulo (state)": 6,
@@ -59,8 +59,8 @@
     "São Vicente, São Paulo (state)": 5,
     "Vila Velha, Espírito Santo": 5,
     "Cariacica, Espírito Santo": 5,
-    "São Bernardo do Campo, São Paulo (state)": 5,
     "Santos, São Paulo (state)": 5,
+    "São Bernardo do Campo, São Paulo (state)": 5,
     "São João de Meriti, Rio de Janeiro (state)": 5,
     "Grajaú, Maranhão": 5,
     "Nova Iguaçu, Rio de Janeiro (state)": 5,
@@ -69,13 +69,13 @@
     "Santo André, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
-    "Embu das Artes, São Paulo (state)": 4,
-    "Joinville, Santa Catarina": 4,
-    "Franco da Rocha, São Paulo (state)": 4
+    "Franca, São Paulo (state)": 4,
+    "Caraguatatuba, São Paulo (state)": 4,
+    "Campos dos Goytacazes, Rio de Janeiro (state)": 4
   },
   "age": {
-    "35-44": 353,
-    "25-34": 316,
+    "35-44": 354,
+    "25-34": 315,
     "45-54": 268,
     "55-64": 122,
     "18-24": 104,
@@ -83,13 +83,13 @@
     "13-17": 22
   },
   "gender": {
-    "F": 622,
-    "M": 438,
-    "U": 168
+    "F": 623,
+    "M": 439,
+    "U": 166
   },
   "state": {
     "São Paulo": 287,
-    "Rio de Janeiro": 101,
+    "Rio de Janeiro": 105,
     "Pernambuco": 24,
     "Minas Gerais": 20,
     "Bahia": 19,
@@ -102,10 +102,9 @@
     "Rio Grande do Sul": 9,
     "Mato Grosso do Sul": 9,
     "Federal District": 9,
-    "Rio Grande do Norte": 7,
+    "Rio Grande do Norte": 8,
     "Alagoas": 6,
     "Mato Grosso": 6,
-    "Pará": 5,
-    "Santa Catarina": 4
+    "Pará": 5
   }
 }
