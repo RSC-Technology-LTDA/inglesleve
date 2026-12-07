@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "country": {
-    "BR": 1181,
+    "BR": 1178,
     "PT": 7,
     "AO": 5,
     "US": 5,
@@ -10,8 +10,8 @@
     "JP": 2,
     "PY": 2,
     "FR": 2,
-    "CD": 1,
     "DE": 1,
+    "CD": 1,
     "JO": 1,
     "IN": 1,
     "BJ": 1,
@@ -27,7 +27,7 @@
     "IE": 1
   },
   "city": {
-    "São Paulo, São Paulo (state)": 123,
+    "São Paulo, São Paulo (state)": 122,
     "Rio de Janeiro, Rio de Janeiro (state)": 68,
     "Campo Limpo Paulista, São Paulo (state)": 45,
     "Belo Horizonte, Minas Gerais": 20,
@@ -51,7 +51,6 @@
     "Osasco, São Paulo (state)": 7,
     "Camaragibe, Pernambuco": 7,
     "Maceió, Alagoas": 6,
-    "Sorocaba, São Paulo (state)": 6,
     "Niterói, Rio de Janeiro (state)": 6,
     "Jaboatão dos Guararapes, Pernambuco": 6,
     "Francisco Morato, São Paulo (state)": 6,
@@ -59,39 +58,40 @@
     "São Vicente, São Paulo (state)": 5,
     "Vila Velha, Espírito Santo": 5,
     "Cariacica, Espírito Santo": 5,
-    "Santos, São Paulo (state)": 5,
+    "Sorocaba, São Paulo (state)": 5,
     "São Bernardo do Campo, São Paulo (state)": 5,
+    "Santos, São Paulo (state)": 5,
     "São João de Meriti, Rio de Janeiro (state)": 5,
     "Nova Iguaçu, Rio de Janeiro (state)": 5,
     "Grajaú, Maranhão": 5,
     "Cotia, São Paulo (state)": 5,
     "São José do Rio Prêto, São Paulo (state)": 5,
-    "Santo André, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
-    "Ribeirão Prêto, São Paulo (state)": 4,
-    "Uberlândia, Minas Gerais": 4,
-    "Franca, São Paulo (state)": 4
+    "Franca, São Paulo (state)": 4,
+    "Marabá, Pará": 4,
+    "Santo André, São Paulo (state)": 4,
+    "Franco da Rocha, São Paulo (state)": 4
   },
   "age": {
     "35-44": 354,
-    "25-34": 315,
-    "45-54": 267,
+    "25-34": 313,
+    "45-54": 265,
     "55-64": 122,
-    "18-24": 102,
+    "18-24": 103,
     "65+": 43,
     "13-17": 22
   },
   "gender": {
-    "F": 624,
-    "M": 439,
-    "U": 162
+    "F": 623,
+    "M": 438,
+    "U": 161
   },
   "state": {
-    "São Paulo": 286,
+    "São Paulo": 283,
     "Rio de Janeiro": 100,
-    "Minas Gerais": 24,
     "Pernambuco": 24,
+    "Minas Gerais": 20,
     "Bahia": 19,
     "Goiás": 17,
     "Paraná": 17,
@@ -102,9 +102,9 @@
     "Rio Grande do Sul": 9,
     "Mato Grosso do Sul": 9,
     "Federal District": 9,
+    "Pará": 9,
     "Rio Grande do Norte": 8,
     "Alagoas": 6,
-    "Mato Grosso": 6,
-    "Pará": 5
+    "Mato Grosso": 6
   }
 }
