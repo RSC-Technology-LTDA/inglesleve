@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "country": {
-    "BR": 1174,
+    "BR": 1172,
     "PT": 7,
     "AO": 5,
     "US": 4,
@@ -11,8 +11,8 @@
     "PY": 2,
     "FR": 2,
     "DE": 1,
-    "IN": 1,
     "JO": 1,
+    "IN": 1,
     "BJ": 1,
     "LU": 1,
     "DO": 1,
@@ -61,35 +61,35 @@
     "Franca, São Paulo (state)": 5,
     "São Bernardo do Campo, São Paulo (state)": 5,
     "São João de Meriti, Rio de Janeiro (state)": 5,
-    "Nova Iguaçu, Rio de Janeiro (state)": 5,
     "Grajaú, Maranhão": 5,
+    "Nova Iguaçu, Rio de Janeiro (state)": 5,
     "Florianópolis, Santa Catarina": 5,
     "São José do Rio Prêto, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
     "Cabo Frio, Rio de Janeiro (state)": 4,
-    "Marabá, Pará": 4,
-    "Pindamonhangaba, São Paulo (state)": 4
+    "Uberaba, Minas Gerais": 4,
+    "Santos, São Paulo (state)": 4
   },
   "age": {
     "35-44": 354,
     "25-34": 312,
-    "45-54": 264,
+    "45-54": 262,
     "55-64": 121,
-    "18-24": 100,
+    "18-24": 101,
     "65+": 43,
-    "13-17": 21
+    "13-17": 20
   },
   "gender": {
     "F": 622,
-    "M": 433,
-    "U": 160
+    "M": 432,
+    "U": 159
   },
   "state": {
     "São Paulo": 278,
     "Rio de Janeiro": 103,
+    "Minas Gerais": 25,
     "Pernambuco": 23,
-    "Minas Gerais": 21,
     "Bahia": 20,
     "Paraná": 16,
     "Goiás": 15,
@@ -100,10 +100,10 @@
     "Espírito Santo": 10,
     "Rio Grande do Sul": 9,
     "Mato Grosso do Sul": 9,
-    "Pará": 9,
     "Federal District": 8,
     "Alagoas": 6,
     "Mato Grosso": 6,
-    "Santa Catarina": 5
+    "Santa Catarina": 5,
+    "Pará": 5
   }
 }
