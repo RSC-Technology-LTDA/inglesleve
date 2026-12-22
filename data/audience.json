@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "country": {
-    "BR": 1162,
+    "BR": 1163,
     "PT": 7,
     "AO": 5,
     "US": 4,
@@ -26,7 +26,7 @@
   },
   "city": {
     "São Paulo, São Paulo (state)": 120,
-    "Rio de Janeiro, Rio de Janeiro (state)": 67,
+    "Rio de Janeiro, Rio de Janeiro (state)": 66,
     "Campo Limpo Paulista, São Paulo (state)": 43,
     "Belo Horizonte, Minas Gerais": 21,
     "Salvador, Bahia": 19,
@@ -58,8 +58,8 @@
     "Cariacica, Espírito Santo": 5,
     "Franca, São Paulo (state)": 5,
     "Brasília, Federal District": 5,
-    "São Bernardo do Campo, São Paulo (state)": 5,
     "Niterói, Rio de Janeiro (state)": 5,
+    "São Bernardo do Campo, São Paulo (state)": 5,
     "São João de Meriti, Rio de Janeiro (state)": 5,
     "Grajaú, Maranhão": 5,
     "Nova Iguaçu, Rio de Janeiro (state)": 5,
@@ -67,27 +67,27 @@
     "São José do Rio Prêto, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
-    "Taubaté, São Paulo (state)": 4,
     "Cotia, São Paulo (state)": 4,
-    "Embu das Artes, São Paulo (state)": 4
+    "Joinville, Santa Catarina": 4,
+    "Santo André, São Paulo (state)": 4
   },
   "age": {
-    "35-44": 352,
-    "25-34": 308,
+    "35-44": 353,
+    "25-34": 307,
     "45-54": 262,
-    "55-64": 120,
-    "18-24": 100,
-    "65+": 44,
+    "55-64": 119,
+    "18-24": 101,
+    "65+": 45,
     "13-17": 17
   },
   "gender": {
-    "F": 616,
+    "F": 618,
     "M": 430,
-    "U": 157
+    "U": 156
   },
   "state": {
-    "São Paulo": 273,
-    "Rio de Janeiro": 99,
+    "São Paulo": 269,
+    "Rio de Janeiro": 98,
     "Pernambuco": 23,
     "Minas Gerais": 21,
     "Bahia": 19,
@@ -101,9 +101,9 @@
     "Espírito Santo": 10,
     "Rio Grande do Sul": 9,
     "Mato Grosso do Sul": 9,
+    "Santa Catarina": 9,
     "Alagoas": 7,
     "Mato Grosso": 6,
-    "Santa Catarina": 5,
     "Pará": 5
   }
 }
