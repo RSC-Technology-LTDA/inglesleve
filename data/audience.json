@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "country": {
     "BR": 1158,
     "PT": 7,
@@ -24,14 +24,14 @@
     "IE": 1
   },
   "city": {
-    "São Paulo, São Paulo (state)": 119,
+    "São Paulo, São Paulo (state)": 118,
     "Rio de Janeiro, Rio de Janeiro (state)": 66,
     "Campo Limpo Paulista, São Paulo (state)": 44,
     "Belo Horizonte, Minas Gerais": 20,
     "Salvador, Bahia": 19,
     "Jundiaí, São Paulo (state)": 16,
     "Goiânia, Goiás": 16,
-    "Curitiba, Paraná": 15,
+    "Curitiba, Paraná": 14,
     "Várzea Paulista, São Paulo (state)": 13,
     "Fortaleza, Ceará": 12,
     "Manaus, Amazonas": 12,
@@ -48,27 +48,27 @@
     "Taguatinga, Federal District": 7,
     "Maceió, Alagoas": 6,
     "Cariacica, Espírito Santo": 6,
-    "Santos, São Paulo (state)": 6,
+    "São Bernardo do Campo, São Paulo (state)": 6,
     "Jaboatão dos Guararapes, Pernambuco": 6,
+    "Camaragibe, Pernambuco": 6,
+    "Francisco Morato, São Paulo (state)": 6,
     "Cuiabá, Mato Grosso": 6,
     "Vila Velha, Espírito Santo": 5,
+    "Franca, São Paulo (state)": 5,
     "Brasília, Federal District": 5,
     "Sorocaba, São Paulo (state)": 5,
-    "São Bernardo do Campo, São Paulo (state)": 5,
     "Niterói, Rio de Janeiro (state)": 5,
+    "Santos, São Paulo (state)": 5,
     "São João de Meriti, Rio de Janeiro (state)": 5,
-    "Camaragibe, Pernambuco": 5,
-    "Grajaú, Maranhão": 5,
     "Nova Iguaçu, Rio de Janeiro (state)": 5,
-    "Francisco Morato, São Paulo (state)": 5,
+    "Grajaú, Maranhão": 5,
     "Embu das Artes, São Paulo (state)": 5,
     "Florianópolis, Santa Catarina": 5,
     "São José do Rio Prêto, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
-    "Gama, Federal District": 4,
-    "Luanda, Luanda Province": 4,
-    "Santo André, São Paulo (state)": 4
+    "Ribeirão Prêto, São Paulo (state)": 4,
+    "Itupeva, São Paulo (state)": 4
   },
   "age": {
     "35-44": 352,
@@ -80,22 +80,22 @@
     "13-17": 17
   },
   "gender": {
-    "F": 616,
+    "F": 617,
     "M": 428,
-    "U": 154
+    "U": 153
   },
   "state": {
-    "São Paulo": 264,
+    "São Paulo": 273,
     "Rio de Janeiro": 97,
-    "Pernambuco": 21,
+    "Pernambuco": 22,
     "Minas Gerais": 20,
     "Bahia": 19,
     "Goiás": 16,
-    "Federal District": 16,
-    "Paraná": 15,
+    "Paraná": 14,
     "Maranhão": 13,
     "Ceará": 12,
     "Amazonas": 12,
+    "Federal District": 12,
     "Espírito Santo": 11,
     "Rio Grande do Sul": 9,
     "Mato Grosso do Sul": 9,
@@ -103,7 +103,6 @@
     "Alagoas": 6,
     "Mato Grosso": 6,
     "Santa Catarina": 5,
-    "Pará": 5,
-    "Luanda Province": 4
+    "Pará": 5
   }
 }
