@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "country": {
-    "BR": 1160,
+    "BR": 1159,
     "PT": 7,
     "AO": 5,
     "US": 4,
@@ -67,29 +67,29 @@
     "São José do Rio Prêto, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
-    "Campina Grande, Paraíba": 4,
-    "Joinville, Santa Catarina": 4
+    "Taubaté, São Paulo (state)": 4,
+    "Uberaba, Minas Gerais": 4
   },
   "age": {
     "35-44": 352,
-    "25-34": 304,
+    "25-34": 305,
     "45-54": 263,
-    "55-64": 119,
-    "18-24": 100,
+    "55-64": 118,
+    "18-24": 99,
     "65+": 45,
     "13-17": 17
   },
   "gender": {
-    "F": 618,
+    "F": 619,
     "M": 428,
-    "U": 154
+    "U": 152
   },
   "state": {
-    "São Paulo": 265,
+    "São Paulo": 269,
     "Rio de Janeiro": 97,
+    "Minas Gerais": 24,
     "Pernambuco": 22,
     "Bahia": 20,
-    "Minas Gerais": 20,
     "Goiás": 15,
     "Paraná": 14,
     "Ceará": 13,
@@ -100,10 +100,9 @@
     "Rio Grande do Sul": 9,
     "Mato Grosso do Sul": 9,
     "Rio Grande do Norte": 9,
-    "Santa Catarina": 9,
     "Alagoas": 6,
     "Mato Grosso": 6,
-    "Pará": 5,
-    "Paraíba": 4
+    "Santa Catarina": 5,
+    "Pará": 5
   }
 }
