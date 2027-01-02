@@ -10,9 +10,10 @@
     "JP": 2,
     "PY": 2,
     "FR": 2,
+    "IE": 2,
     "DE": 1,
-    "JO": 1,
     "IN": 1,
+    "JO": 1,
     "LU": 1,
     "DO": 1,
     "VE": 1,
@@ -20,18 +21,17 @@
     "MA": 1,
     "PE": 1,
     "NG": 1,
-    "GB": 1,
-    "IE": 1
+    "GB": 1
   },
   "city": {
-    "São Paulo, São Paulo (state)": 118,
+    "São Paulo, São Paulo (state)": 119,
     "Rio de Janeiro, Rio de Janeiro (state)": 66,
-    "Campo Limpo Paulista, São Paulo (state)": 43,
+    "Campo Limpo Paulista, São Paulo (state)": 44,
     "Salvador, Bahia": 19,
-    "Belo Horizonte, Minas Gerais": 18,
-    "Jundiaí, São Paulo (state)": 16,
-    "Curitiba, Paraná": 16,
+    "Belo Horizonte, Minas Gerais": 19,
+    "Jundiaí, São Paulo (state)": 15,
     "Goiânia, Goiás": 15,
+    "Curitiba, Paraná": 15,
     "Várzea Paulista, São Paulo (state)": 14,
     "Fortaleza, Ceará": 12,
     "Manaus, Amazonas": 12,
@@ -55,7 +55,6 @@
     "Cuiabá, Mato Grosso": 6,
     "Vila Velha, Espírito Santo": 5,
     "Franca, São Paulo (state)": 5,
-    "Brasília, Federal District": 5,
     "Sorocaba, São Paulo (state)": 5,
     "Santos, São Paulo (state)": 5,
     "São João de Meriti, Rio de Janeiro (state)": 5,
@@ -65,9 +64,10 @@
     "São José do Rio Prêto, São Paulo (state)": 5,
     "Belém, Pará": 5,
     "Nilópolis, Rio de Janeiro (state)": 5,
-    "Maceió, Alagoas": 4,
+    "Anápolis, Goiás": 4,
     "Uberlândia, Minas Gerais": 4,
-    "Uberaba, Minas Gerais": 4,
+    "Gama, Federal District": 4,
+    "Brasília, Federal District": 4,
     "Carapicuíba, São Paulo (state)": 4
   },
   "age": {
@@ -75,25 +75,25 @@
     "25-34": 305,
     "45-54": 263,
     "55-64": 118,
-    "18-24": 96,
+    "18-24": 97,
     "65+": 45,
     "13-17": 16
   },
   "gender": {
-    "F": 617,
-    "M": 425,
-    "U": 152
+    "F": 618,
+    "M": 424,
+    "U": 153
   },
   "state": {
-    "São Paulo": 266,
+    "São Paulo": 267,
     "Rio de Janeiro": 96,
-    "Minas Gerais": 26,
+    "Minas Gerais": 23,
     "Pernambuco": 22,
     "Bahia": 19,
-    "Paraná": 16,
-    "Goiás": 15,
+    "Goiás": 19,
+    "Federal District": 16,
+    "Paraná": 15,
     "Maranhão": 13,
-    "Federal District": 13,
     "Ceará": 12,
     "Amazonas": 12,
     "Espírito Santo": 11,
@@ -102,7 +102,6 @@
     "Rio Grande do Sul": 8,
     "Mato Grosso": 6,
     "Santa Catarina": 5,
-    "Pará": 5,
-    "Alagoas": 4
+    "Pará": 5
   }
 }
